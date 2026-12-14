@@ -8,17 +8,18 @@
 
 \<h3 align="center">Engineer in Progress · Curious by Design\</h3>
 
-\<p align="center">   \<img src="[https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=19&duration=3000&pause=1000&color=9B7B83&center=true&vCenter=true&width=650&lines=Applied+AI+%26+Machine+Learning;Building+with+LLMs+%26+Computer+Vision;Backend+Engineering+%26+Intelligent+Systems;Turning+Ideas+into+Intelligence+%E2%9C%A7](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono\&size=19\&duration=3000\&pause=1000\&color=9B7B83\&center=true\&vCenter=true\&width=650\&lines=Applied+AI+%26+Machine+Learning;Building+with+LLMs+%26+Computer+Vision;Backend+Engineering+%26+Intelligent+Systems;Turning+Ideas+into+Intelligence+%E2%9C%A7)" alt="Typing animation" /> \</p>
-
-\<p align="center">   \<a href="[https://github.com/Sayani-sia1609](https://github.com/Sayani-sia1609)">GitHub\</a> ·   \<a href="[https://www.linkedin.com/in/sayani-das-16sept2004](https://www.linkedin.com/in/sayani-das-16sept2004)">LinkedIn\</a> \</p>
-
 \<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=Sayani-sia1609&style=flat-square&color=B99AA2&label=PROFILE+VISITORS](https://komarev.com/ghpvc/?username=Sayani-sia1609\&style=flat-square\&color=B99AA2\&label=PROFILE+VISITORS)" alt="Profile visitors" />
+&#x20; \<img src="[https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=19&duration=3000&pause=1000&color=9B7B83&center=true&vCenter=true&width=650&lines=Applied+AI+%26+Machine+Learning;Building+with+LLMs+%26+Computer+Vision;Backend+Engineering+%26+Intelligent+Systems;Turning+Ideas+into+Intelligence+%E2%9C%A7](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono\&size=19\&duration=3000\&pause=1000\&color=9B7B83\&center=true\&vCenter=true\&width=650\&lines=Applied+AI+%26+Machine+Learning;Building+with+LLMs+%26+Computer+Vision;Backend+Engineering+%26+Intelligent+Systems;Turning+Ideas+into+Intelligence+%E2%9C%A7)" alt="Typing animation" />
 \</p>
 
 \<p align="center">
-&#x20; \<em>Somewhere between curiosity and creation, ideas become intelligence.\</em>
+&#x20; \<a href="[https://github.com/Sayani-sia1609](https://github.com/Sayani-sia1609)">GitHub\</a> ·
+&#x20; \<a href="[https://www.linkedin.com/in/sayani-das-16sept2004](https://www.linkedin.com/in/sayani-das-16sept2004)">LinkedIn\</a>
 \</p>
+
+\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=Sayani-sia1609&style=flat-square&color=B99AA2&label=PROFILE+VISITORS](https://komarev.com/ghpvc/?username=Sayani-sia1609\&style=flat-square\&color=B99AA2\&label=PROFILE+VISITORS)" alt="Profile visitors" /> \</p>
+
+\<p align="center">   \<em>Somewhere between curiosity and creation, ideas become intelligence.\</em> \</p>
 
 ---
 
@@ -67,15 +68,7 @@ I enjoy working at the intersection of machine learning, backend engineering and
 
 ### Tools & Platforms
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=flat-square\&logo=git\&logoColor=white)" alt="Git"/>
-&#x20; \<img src="[https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=flat-square\&logo=github\&logoColor=white)" alt="GitHub"/>
-&#x20; \<img src="[https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-2496ED?style=flat-square\&logo=docker\&logoColor=white)" alt="Docker"/>
-&#x20; \<img src="[https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white](https://img.shields.io/badge/AWS-232F3E?style=flat-square\&logo=amazonaws\&logoColor=white)" alt="AWS"/>
-&#x20; \<img src="[https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white](https://img.shields.io/badge/Vercel-000000?style=flat-square\&logo=vercel\&logoColor=white)" alt="Vercel"/>
-&#x20; \<img src="[https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white](https://img.shields.io/badge/Railway-0B0D0E?style=flat-square\&logo=railway\&logoColor=white)" alt="Railway"/>
-&#x20; \<img src="[https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white](https://img.shields.io/badge/Jupyter-F37626?style=flat-square\&logo=jupyter\&logoColor=white)" alt="Jupyter"/>
-\</p>
+\<p>   \<img src="[https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=flat-square\&logo=git\&logoColor=white)" alt="Git"/>   \<img src="[https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=flat-square\&logo=github\&logoColor=white)" alt="GitHub"/>   \<img src="[https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-2496ED?style=flat-square\&logo=docker\&logoColor=white)" alt="Docker"/>   \<img src="[https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white](https://img.shields.io/badge/AWS-232F3E?style=flat-square\&logo=amazonaws\&logoColor=white)" alt="AWS"/>   \<img src="[https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white](https://img.shields.io/badge/Vercel-000000?style=flat-square\&logo=vercel\&logoColor=white)" alt="Vercel"/>   \<img src="[https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white](https://img.shields.io/badge/Railway-0B0D0E?style=flat-square\&logo=railway\&logoColor=white)" alt="Railway"/>   \<img src="[https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white](https://img.shields.io/badge/Jupyter-F37626?style=flat-square\&logo=jupyter\&logoColor=white)" alt="Jupyter"/> \</p>
 
 ---
 
@@ -118,7 +111,7 @@ An integrated semantic segmentation framework exploring spatial degradation esti
 
 **Focus:** Deep Learning · Computer Vision · Semantic Segmentation
 
-*Research-oriented engineering project in progress.*
+*Engineering project in progress.*
 
 \</td>
 \<td width="50%" valign="top">
@@ -173,14 +166,9 @@ I also enjoy building smaller applications, backend utilities and prototypes whi
 
 ## ୨ৎ GitHub at a glance
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=Sayani-sia1609&show_icons=true&hide_border=true&bg_color=00000000&title_color=9B7B83&icon_color=B99AA2&text_color=777777](https://github-readme-stats.vercel.app/api?username=Sayani-sia1609\&show_icons=true\&hide_border=true\&bg_color=00000000\&title_color=9B7B83\&icon_color=B99AA2\&text_color=777777)" height="165" alt="GitHub statistics"/>
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Sayani-sia1609&layout=compact&hide_border=true&bg_color=00000000&title_color=9B7B83&text_color=777777](https://github-readme-stats.vercel.app/api/top-langs/?username=Sayani-sia1609\&layout=compact\&hide_border=true\&bg_color=00000000\&title_color=9B7B83\&text_color=777777)" height="165" alt="Most used languages"/>
-\</p>
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=Sayani-sia1609&show_icons=true&hide_border=true&bg_color=00000000&title_color=9B7B83&icon_color=B99AA2&text_color=777777](https://github-readme-stats.vercel.app/api?username=Sayani-sia1609\&show_icons=true\&hide_border=true\&bg_color=00000000\&title_color=9B7B83\&icon_color=B99AA2\&text_color=777777)" height="165" alt="GitHub statistics"/>   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Sayani-sia1609&layout=compact&hide_border=true&bg_color=00000000&title_color=9B7B83&text_color=777777](https://github-readme-stats.vercel.app/api/top-langs/?username=Sayani-sia1609\&layout=compact\&hide_border=true\&bg_color=00000000\&title_color=9B7B83\&text_color=777777)" height="165" alt="Most used languages"/> \</p>
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=Sayani-sia1609&hide_border=true&background=00000000&ring=B99AA2&fire=9B7B83&currStreakLabel=9B7B83&sideLabels=777777&dates=999999](https://streak-stats.demolab.com?user=Sayani-sia1609\&hide_border=true\&background=00000000\&ring=B99AA2\&fire=9B7B83\&currStreakLabel=9B7B83\&sideLabels=777777\&dates=999999)" width="75%" alt="GitHub streak statistics"/>
-\</p>
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=Sayani-sia1609&hide_border=true&background=00000000&ring=B99AA2&fire=9B7B83&currStreakLabel=9B7B83&sideLabels=777777&dates=999999](https://streak-stats.demolab.com?user=Sayani-sia1609\&hide_border=true\&background=00000000\&ring=B99AA2\&fire=9B7B83\&currStreakLabel=9B7B83\&sideLabels=777777\&dates=999999)" width="75%" alt="GitHub streak statistics"/> \</p>
 
 \<p align="center">
 &#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Sayani-sia1609&bg_color=00000000&color=9B7B83&line=B99AA2&point=55464D&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Sayani-sia1609\&bg_color=00000000\&color=9B7B83\&line=B99AA2\&point=55464D\&area=true\&hide_border=true)" width="100%" alt="Contribution activity graph"/>
@@ -194,7 +182,7 @@ Not everything needs to be code.
 
 - ☕ Coffee, creativity and thoughtful conversations.
 - 📚 Philosophy, finance and understanding how things work.
-- 🎨 Fashion,Design, aesthetics and making ordinary things feel special.
+- 🎨 Design, aesthetics and making ordinary things feel special.
 - 🌱 Becoming a little more intentional every day.
 
 ---
