@@ -215,7 +215,7 @@ Not everything needs to be code.
 
 - ☕ Coffee, creativity and thoughtful conversations.
 - 📚 Philosophy, finance and understanding how things work.
-- 🎨 Design, aesthetics and making ordinary things feel special.
+- 🎨 Fashion,Design, aesthetics and making ordinary things feel special.
 - 🌱 Becoming a little more intentional every day.
 
 ---
