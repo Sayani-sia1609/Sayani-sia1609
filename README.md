@@ -186,6 +186,7 @@ I also enjoy building smaller applications, backend utilities and prototypes whi
 
 ## ୨ৎ GitHub at a glance
 
+
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Sayani-sia1609&show_icons=true&hide_border=true&bg_color=0D1117&title_color=E6B9C5&icon_color=E6A6B7&text_color=F0EDF0" height="180" alt="GitHub statistics"/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sayani-sia1609&layout=compact&hide_border=true&bg_color=0D1117&title_color=E6B9C5&text_color=F0EDF0" height="180" alt="Most used languages"/>
@@ -195,12 +196,18 @@ I also enjoy building smaller applications, backend utilities and prototypes whi
   <img src="https://streak-stats.demolab.com?user=Sayani-sia1609&hide_border=true&background=0D1117&ring=E6A6B7&fire=F0C7D2&currStreakLabel=E6B9C5&sideLabels=F0EDF0&dates=C5BBC2&sideNums=FFFFFF&currStreakNum=FFFFFF&stroke=E6A6B7&border=30363D" width="85%" alt="GitHub streak statistics"/>
 </p>
 
+### Contribution Activity
+
+
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sayani-sia1609&bg_color=0D1117&color=F0EDF0&line=E6A6B7&point=FFFFFF&area=true&area_color=9B7B83&hide_border=true" width="100%" alt="Contribution activity graph"/>
+  <img
+    src="https://ghchart.rshah.org/D65A8A/Sayani-sia1609"
+    alt="GitHub contribution graph"
+    width="95%"
+  />
 </p>
 
 
----
 
 ## ୨ৎ Beyond the terminal
 
