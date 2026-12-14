@@ -1,25 +1,29 @@
+
 # ✿ Sayani Das — Sia
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=E8D9D8&height=190&section=header&text=Sia&fontSize=65&fontColor=55464D&animation=fadeIn&fontAlignY=38&desc=Ideas%20into%20Intelligence&descAlignY=60&descSize=16](https://capsule-render.vercel.app/api?type=waving\&color=E8D9D8\&height=190\&section=header\&text=Sia\&fontSize=65\&fontColor=55464D\&animation=fadeIn\&fontAlignY=38\&desc=Ideas%20into%20Intelligence\&descAlignY=60\&descSize=16)" width="100%" />
-\</p>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=E8D9D8&height=190&section=header&text=Sia&fontSize=65&fontColor=55464D&animation=fadeIn&fontAlignY=38&desc=Ideas%20into%20Intelligence&descAlignY=60&descSize=16" width="100%" />
+</p>
 
-\<h1 align="center">Hi, I'm Sayani (Sia) ✿\</h1>
+<h1 align="center">Hi, I'm Sayani (Sia) ✿</h1>
+<h3 align="center">Engineer in Progress · Curious by Design</h3>
 
-\<h3 align="center">Engineer in Progress · Curious by Design\</h3>
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=19&duration=3000&pause=1000&color=9B7B83&center=true&vCenter=true&width=650&lines=Applied+AI+%26+Machine+Learning;Building+with+LLMs+%26+Computer+Vision;Backend+Engineering+%26+Intelligent+Systems;Turning+Ideas+into+Intelligence+%E2%9C%A7" alt="Typing animation" />
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=19&duration=3000&pause=1000&color=9B7B83&center=true&vCenter=true&width=650&lines=Applied+AI+%26+Machine+Learning;Building+with+LLMs+%26+Computer+Vision;Backend+Engineering+%26+Intelligent+Systems;Turning+Ideas+into+Intelligence+%E2%9C%A7](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono\&size=19\&duration=3000\&pause=1000\&color=9B7B83\&center=true\&vCenter=true\&width=650\&lines=Applied+AI+%26+Machine+Learning;Building+with+LLMs+%26+Computer+Vision;Backend+Engineering+%26+Intelligent+Systems;Turning+Ideas+into+Intelligence+%E2%9C%A7)" alt="Typing animation" />
-\</p>
+<p align="center">
+  <a href="https://github.com/Sayani-sia1609">GitHub</a> ·
+  <a href="https://www.linkedin.com/in/sayani-das-16sept2004">LinkedIn</a>
+</p>
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/Sayani-sia1609](https://github.com/Sayani-sia1609)">GitHub\</a> ·
-&#x20; \<a href="[https://www.linkedin.com/in/sayani-das-16sept2004](https://www.linkedin.com/in/sayani-das-16sept2004)">LinkedIn\</a>
-\</p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Sayani-sia1609&style=flat-square&color=B99AA2&label=PROFILE+VISITORS" alt="Profile visitors" />
+</p>
 
-\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=Sayani-sia1609&style=flat-square&color=B99AA2&label=PROFILE+VISITORS](https://komarev.com/ghpvc/?username=Sayani-sia1609\&style=flat-square\&color=B99AA2\&label=PROFILE+VISITORS)" alt="Profile visitors" /> \</p>
-
-\<p align="center">   \<em>Somewhere between curiosity and creation, ideas become intelligence.\</em> \</p>
+<p align="center">
+  <em>Somewhere between curiosity and creation, ideas become intelligence.</em>
+</p>
 
 ---
 
@@ -44,31 +48,45 @@ I enjoy working at the intersection of machine learning, backend engineering and
 
 ### Languages
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)" alt="Python"/>
-&#x20; \<img src="[https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-ED8B00?style=flat-square\&logo=openjdk\&logoColor=white)" alt="Java"/>
-&#x20; \<img src="[https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black](https://img.shields.io/badge/C-A8B9CC?style=flat-square\&logo=c\&logoColor=black)" alt="C"/>
-&#x20; \<img src="[https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=flat-square\&logo=mysql\&logoColor=white)" alt="SQL"/>
-&#x20; \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black)" alt="JavaScript"/>
-\</p>
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C"/>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="SQL"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
+</p>
 
 ### AI / Machine Learning
 
-\<p>   \<img src="[https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square\&logo=pytorch\&logoColor=white)" alt="PyTorch"/>   \<img src="[https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square\&logo=tensorflow\&logoColor=white)" alt="TensorFlow"/>   \<img src="[https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square\&logo=scikitlearn\&logoColor=white)" alt="Scikit-learn"/>   \<img src="[https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=flat-square\&logo=pandas\&logoColor=white)" alt="Pandas"/>   \<img src="[https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=flat-square\&logo=numpy\&logoColor=white)" alt="NumPy"/> \</p>
+<p>
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch"/>
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow"/>
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"/>
+</p>
 
 ### Backend & Development
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-009688?style=flat-square\&logo=fastapi\&logoColor=white)" alt="FastAPI"/>
-&#x20; \<img src="[https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white](https://img.shields.io/badge/Flask-000000?style=flat-square\&logo=flask\&logoColor=white)" alt="Flask"/>
-&#x20; \<img src="[https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=flat-square\&logo=react\&logoColor=61DAFB)" alt="React"/>
-&#x20; \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=flat-square\&logo=html5\&logoColor=white)" alt="HTML5"/>
-&#x20; \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=flat-square\&logo=css3\&logoColor=white)" alt="CSS3"/>
-\</p>
+<p>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
+  <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask"/>
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3"/>
+</p>
 
 ### Tools & Platforms
 
-\<p>   \<img src="[https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=flat-square\&logo=git\&logoColor=white)" alt="Git"/>   \<img src="[https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=flat-square\&logo=github\&logoColor=white)" alt="GitHub"/>   \<img src="[https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-2496ED?style=flat-square\&logo=docker\&logoColor=white)" alt="Docker"/>   \<img src="[https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white](https://img.shields.io/badge/AWS-232F3E?style=flat-square\&logo=amazonaws\&logoColor=white)" alt="AWS"/>   \<img src="[https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white](https://img.shields.io/badge/Vercel-000000?style=flat-square\&logo=vercel\&logoColor=white)" alt="Vercel"/>   \<img src="[https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white](https://img.shields.io/badge/Railway-0B0D0E?style=flat-square\&logo=railway\&logoColor=white)" alt="Railway"/>   \<img src="[https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white](https://img.shields.io/badge/Jupyter-F37626?style=flat-square\&logo=jupyter\&logoColor=white)" alt="Jupyter"/> \</p>
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS"/>
+  <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel"/>
+  <img src="https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white" alt="Railway"/>
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter"/>
+</p>
 
 ---
 
@@ -76,9 +94,9 @@ I enjoy working at the intersection of machine learning, backend engineering and
 
 *A collection of experiments, ideas and engineering projects.*
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ### ☁️ Little Weather
 
@@ -86,10 +104,10 @@ A weather application combining a React frontend with a FastAPI backend, integra
 
 **Focus:** API Integration · Backend Development · Deployment
 
-\<a href="[https://little-weather-seven.vercel.app/](https://little-weather-seven.vercel.app/)">↗ Live Application\</a>
+<a href="https://little-weather-seven.vercel.app/">↗ Live Application</a>
 
-\</td>
-\<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
 ### ❤️ CardioSense
 
@@ -97,13 +115,13 @@ An ML-based cardiovascular risk prediction project exploring multiple machine le
 
 **Focus:** Machine Learning · Model Evaluation · FastAPI
 
-\<a href="[https://github.com/Sayani-sia1609/CardioSense](https://github.com/Sayani-sia1609/CardioSense)">↗ Repository\</a>
+<a href="https://github.com/Sayani-sia1609/CardioSense">↗ Repository</a>
 
-\</td>
-\</tr>
+</td>
+</tr>
 
-\<tr>
-\<td width="50%" valign="top">
+<tr>
+<td width="50%" valign="top">
 
 ### 🏙️ DASegNet
 
@@ -113,8 +131,8 @@ An integrated semantic segmentation framework exploring spatial degradation esti
 
 *Engineering project in progress.*
 
-\</td>
-\<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
 ### 🖐️ Gesture-Controlled Mouse
 
@@ -122,13 +140,13 @@ A hands-free mouse control application that uses real-time hand gesture recognit
 
 **Focus:** Computer Vision · Hand Tracking · Gesture Recognition · Human-Computer Interaction
 
-\<a href="[https://github.com/Sayani-sia1609/Gesture_Control](https://github.com/Sayani-sia1609/Gesture_Control)">↗ Repository\</a>
+<a href="https://github.com/Sayani-sia1609/Gesture_Control">↗ Repository</a>
 
-\</td>
-\</tr>
+</td>
+</tr>
 
-\<tr>
-\<td width="50%" valign="top">
+<tr>
+<td width="50%" valign="top">
 
 ### 📈 Trading Bot
 
@@ -138,18 +156,18 @@ Exploring automated trading systems and time-series-based market analysis, with 
 
 *Currently in development.*
 
-\</td>
-\<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
 ### ✨ More experiments
 
 I also enjoy building smaller applications, backend utilities and prototypes while exploring new technologies.
 
-\<a href="[https://github.com/Sayani-sia1609?tab=repositories](https://github.com/Sayani-sia1609?tab=repositories)">↗ Explore All Repositories\</a>
+<a href="https://github.com/Sayani-sia1609?tab=repositories">↗ Explore All Repositories</a>
 
-\</td>
-\</tr>
-\</table>
+</td>
+</tr>
+</table>
 
 ---
 
@@ -166,13 +184,18 @@ I also enjoy building smaller applications, backend utilities and prototypes whi
 
 ## ୨ৎ GitHub at a glance
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=Sayani-sia1609&show_icons=true&hide_border=true&bg_color=00000000&title_color=9B7B83&icon_color=B99AA2&text_color=777777](https://github-readme-stats.vercel.app/api?username=Sayani-sia1609\&show_icons=true\&hide_border=true\&bg_color=00000000\&title_color=9B7B83\&icon_color=B99AA2\&text_color=777777)" height="165" alt="GitHub statistics"/>   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Sayani-sia1609&layout=compact&hide_border=true&bg_color=00000000&title_color=9B7B83&text_color=777777](https://github-readme-stats.vercel.app/api/top-langs/?username=Sayani-sia1609\&layout=compact\&hide_border=true\&bg_color=00000000\&title_color=9B7B83\&text_color=777777)" height="165" alt="Most used languages"/> \</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Sayani-sia1609&show_icons=true&hide_border=true&bg_color=00000000&title_color=9B7B83&icon_color=B99AA2&text_color=777777" height="165" alt="GitHub statistics"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sayani-sia1609&layout=compact&hide_border=true&bg_color=00000000&title_color=9B7B83&text_color=777777" height="165" alt="Most used languages"/>
+</p>
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=Sayani-sia1609&hide_border=true&background=00000000&ring=B99AA2&fire=9B7B83&currStreakLabel=9B7B83&sideLabels=777777&dates=999999](https://streak-stats.demolab.com?user=Sayani-sia1609\&hide_border=true\&background=00000000\&ring=B99AA2\&fire=9B7B83\&currStreakLabel=9B7B83\&sideLabels=777777\&dates=999999)" width="75%" alt="GitHub streak statistics"/> \</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Sayani-sia1609&hide_border=true&background=00000000&ring=B99AA2&fire=9B7B83&currStreakLabel=9B7B83&sideLabels=777777&dates=999999" width="75%" alt="GitHub streak statistics"/>
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Sayani-sia1609&bg_color=00000000&color=9B7B83&line=B99AA2&point=55464D&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Sayani-sia1609\&bg_color=00000000\&color=9B7B83\&line=B99AA2\&point=55464D\&area=true\&hide_border=true)" width="100%" alt="Contribution activity graph"/>
-\</p>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sayani-sia1609&bg_color=00000000&color=9B7B83&line=B99AA2&point=55464D&area=true&hide_border=true" width="100%" alt="Contribution activity graph"/>
+</p>
 
 ---
 
@@ -191,19 +214,19 @@ Not everything needs to be code.
 
 I'm always happy to connect with people who enjoy building, learning and exchanging ideas.
 
-\<p align="center">
-&#x20; \<a href="[https://www.linkedin.com/in/sayani-das-16sept2004](https://www.linkedin.com/in/sayani-das-16sept2004)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-B99AA2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-B99AA2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/Sayani-sia1609](https://github.com/Sayani-sia1609)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow-55464D?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-55464D?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/sayani-das-16sept2004">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-B99AA2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/Sayani-sia1609">
+    <img src="https://img.shields.io/badge/GitHub-Follow-55464D?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+</p>
 
-\<p align="center">
-&#x20; \<em>Still learning. Still building. Always curious.\</em>
-\</p>
+<p align="center">
+  <em>Still learning. Still building. Always curious.</em>
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=E8D9D8&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=E8D9D8\&height=100\&section=footer)" width="100%" />
-\</p>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=E8D9D8&height=100&section=footer" width="100%" />
+</p>
