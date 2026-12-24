@@ -94,80 +94,53 @@ I enjoy working at the intersection of machine learning, backend engineering and
 
 *A collection of experiments, ideas and engineering projects.*
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### ☁️ Little Weather
-
-A weather application combining a React frontend with a FastAPI backend, integrating weather data through APIs.
-
-**Focus:** API Integration · Backend Development · Deployment
-
-<a href="https://little-weather-seven.vercel.app/">↗ Live Application</a>
-
-</td>
-<td width="50%" valign="top">
-
-### ❤️ CardioSense
-
-An ML-based cardiovascular risk prediction project exploring multiple machine learning and deep learning models, feature processing and ensemble techniques.
-
-**Focus:** Machine Learning · Model Evaluation · FastAPI
-
-<a href="https://github.com/Sayani-sia1609/CardioSense">↗ Repository</a>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### 🏙️ DASegNet
-
-An integrated semantic segmentation framework exploring spatial degradation estimation and uncertainty-guided feature adaptation under previously unseen image degradations.
-
-**Focus:** Deep Learning · Computer Vision · Semantic Segmentation
-
-*Engineering project in progress.*
-
-</td>
-<td width="50%" valign="top">
+\<table> \<tr> \<td width="50%" valign="top">
 
 ### 🖐️ Gesture-Controlled Mouse
 
-A hands-free mouse control application that uses real-time hand gesture recognition to control cursor movement and perform mouse actions.
+A hands-free mouse control application using real-time hand gesture recognition to control cursor movement and perform mouse actions.
 
-**Focus:** Computer Vision · Hand Tracking · Gesture Recognition · Human-Computer Interaction
+**Focus:** Computer Vision · MediaPipe · Hand Tracking · Human-Computer Interaction
 
-<a href="https://github.com/Sayani-sia1609/Gesture_Control">↗ Repository</a>
+\<a href="[https://github.com/Sayani-sia1609/Gesture_Control](https://github.com/Sayani-sia1609/Gesture_Control)">↗ Repository\</a>
 
-</td>
-</tr>
+\</td> \<td width="50%" valign="top">
 
-<tr>
-<td width="50%" valign="top">
+### 🏙️ NYC Airbnb Room Type Predictor
 
-### 📈 Trading Bot
+An end-to-end machine learning application that predicts Airbnb room categories using listing attributes, geographical information and booking activity.
 
-Exploring automated trading systems and time-series-based market analysis, with a focus on connecting predictive models to real-world applications.
+**Focus:** Machine Learning · Random Forest · FastAPI · Model Deployment
 
-**Focus:** Python · Time Series Analysis · APIs
+\<a href="[https://nyc-room-type-predictor-sia.netlify.app/](https://nyc-room-type-predictor-sia.netlify.app/)">↗ Live Application\</a> · \<a href="[https://github.com/Sayani-sia1609/House_price_predictor](https://github.com/Sayani-sia1609/House_price_predictor)">Repository\</a>
 
-<a href="https://github.com/Sayani-sia1609/trading_bot">↗ Repository</a>
+\</td>
+\</tr>
 
-</td>
-<td width="50%" valign="top">
+\<tr>
+\<td width="50%" valign="top">
 
-### ✨ More experiments
+### 🔬 Research Lab
 
-I also enjoy building smaller applications, backend utilities and prototypes while exploring new technologies.
+An LLM-powered research assistant that uses web search, custom tools and agent workflows to research topics and generate structured findings.
 
-<a href="https://github.com/Sayani-sia1609?tab=repositories">↗ Explore All Repositories</a>
+**Focus:** Agentic AI · LangChain · Tool Calling · LLM Applications
 
-</td>
-</tr>
-</table>
+\</td>
+\<td width="50%" valign="top">
+
+### ✨ More projects on their way...
+
+New ideas are brewing. More experiments, more intelligent systems and more things to build.
+
+*Stay curious. Stay tuned.*
+
+\<a href="[https://github.com/Sayani-sia1609?tab=repositories](https://github.com/Sayani-sia1609?tab=repositories)">↗ Explore Repositories\</a>
+
+\</td>
+\</tr>
+\</table>
+
 
 ---
 
