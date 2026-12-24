@@ -1,4 +1,3 @@
-
 # ✿ Sayani Das — Sia
 
 <p align="center">
@@ -94,17 +93,20 @@ I enjoy working at the intersection of machine learning, backend engineering and
 
 *A collection of experiments, ideas and engineering projects.*
 
-\<table> \<tr> \<td width="50%" valign="top">
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ### 🖐️ Gesture-Controlled Mouse
 
-A hands-free mouse control application using real-time hand gesture recognition to control cursor movement and perform mouse actions.
+A hands-free mouse control application that uses real-time hand gesture recognition to control cursor movement and perform mouse actions.
 
 **Focus:** Computer Vision · MediaPipe · Hand Tracking · Human-Computer Interaction
 
-\<a href="[https://github.com/Sayani-sia1609/Gesture_Control](https://github.com/Sayani-sia1609/Gesture_Control)">↗ Repository\</a>
+<a href="https://github.com/Sayani-sia1609/Gesture_Control">↗ Repository</a>
 
-\</td> \<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
 ### 🏙️ NYC Airbnb Room Type Predictor
 
@@ -112,13 +114,13 @@ An end-to-end machine learning application that predicts Airbnb room categories 
 
 **Focus:** Machine Learning · Random Forest · FastAPI · Model Deployment
 
-\<a href="[https://nyc-room-type-predictor-sia.netlify.app/](https://nyc-room-type-predictor-sia.netlify.app/)">↗ Live Application\</a> · \<a href="[https://github.com/Sayani-sia1609/House_price_predictor](https://github.com/Sayani-sia1609/House_price_predictor)">Repository\</a>
+<a href="https://nyc-room-type-predictor-sia.netlify.app/">↗ Live Application</a> · <a href="https://github.com/Sayani-sia1609/House_price_predictor">Repository</a>
 
-\</td>
-\</tr>
+</td>
+</tr>
 
-\<tr>
-\<td width="50%" valign="top">
+<tr>
+<td width="50%" valign="top">
 
 ### 🔬 Research Lab
 
@@ -126,8 +128,8 @@ An LLM-powered research assistant that uses web search, custom tools and agent w
 
 **Focus:** Agentic AI · LangChain · Tool Calling · LLM Applications
 
-\</td>
-\<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
 ### ✨ More projects on their way...
 
@@ -135,12 +137,11 @@ New ideas are brewing. More experiments, more intelligent systems and more thing
 
 *Stay curious. Stay tuned.*
 
-\<a href="[https://github.com/Sayani-sia1609?tab=repositories](https://github.com/Sayani-sia1609?tab=repositories)">↗ Explore Repositories\</a>
+<a href="https://github.com/Sayani-sia1609?tab=repositories">↗ Explore All Repositories</a>
 
-\</td>
-\</tr>
-\</table>
-
+</td>
+</tr>
+</table>
 
 ---
 
@@ -156,10 +157,6 @@ New ideas are brewing. More experiments, more intelligent systems and more thing
 
 ## ୨ৎ GitHub at a glance
 
-
-## ୨ৎ GitHub at a glance
-
-
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Sayani-sia1609&show_icons=true&hide_border=true&bg_color=0D1117&title_color=E6B9C5&icon_color=E6A6B7&text_color=F0EDF0" height="180" alt="GitHub statistics"/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sayani-sia1609&layout=compact&hide_border=true&bg_color=0D1117&title_color=E6B9C5&text_color=F0EDF0" height="180" alt="Most used languages"/>
@@ -171,7 +168,6 @@ New ideas are brewing. More experiments, more intelligent systems and more thing
 
 ### Contribution Activity
 
-
 <p align="center">
   <img
     src="https://ghchart.rshah.org/D65A8A/Sayani-sia1609"
@@ -180,7 +176,7 @@ New ideas are brewing. More experiments, more intelligent systems and more thing
   />
 </p>
 
-
+---
 
 ## ୨ৎ Beyond the terminal
 
@@ -188,7 +184,7 @@ Not everything needs to be code.
 
 - ☕ Coffee, creativity and thoughtful conversations.
 - 📚 Philosophy, finance and understanding how things work.
-- 🎨 Fashion,Design, aesthetics and making ordinary things feel special.
+- 🎨 Fashion, design, aesthetics and making ordinary things feel special.
 - 🌱 Becoming a little more intentional every day.
 
 ---
